@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MUBAS ICE — January 2026 Intake</title>
+  <style>
+    :root{
+      --mubas-blue:#005A9C;
+      --mubas-gold:#FFCA00;
+      --muted:#f4f6f8;
+      --maxwidth:1100px;
+      --radius:10px;
+      --text:#1b1b1b;
+    }
+    *{box-sizing:border-box}
+    body{font-family: system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; margin:0; color:var(--text); line-height:1.45}
+
+    /* Hero */
+    .hero{
+      background-image: linear-gradient(rgba(0,90,156,0.55), rgba(0,90,156,0.55)), url('https://pbs.twimg.com/media/G4lc62xW4AAK9g8.jpg');
+      background-size:cover; background-position:center; color:white; padding:60px 20px 80px;
+    }
+    .container{max-width:var(--maxwidth); margin:0 auto}
+    .topbar{display:flex; align-items:center; gap:18px}
+    .logo{height:72px}
+    .hero h1{font-size:28px; margin:14px 0 6px}
+    .hero p{margin:0 0 18px; opacity:0.95}
+    .btn{background:var(--mubas-gold); color:#111; padding:12px 18px; border-radius:6px; text-decoration:none; font-weight:700}
+
+    /* Sections */
+    section{padding:36px 20px}
+    .card{background:white; border-radius:var(--radius); box-shadow:0 6px 22px rgba(0,0,0,0.08); padding:20px}
+
+    h2{color:var(--mubas-blue); margin-top:0}
+
+    /* Programs table */
+    table{width:100%; border-collapse:collapse; margin-top:12px}
+    th,td{padding:10px; border:1px solid #e6e9ee; text-align:left; vertical-align:top; font-size:14px}
+    th{background:#f8fafd; color:var(--mubas-blue)}
+
+    /* Responsive */
+    @media (min-width:760px){
+      .hero{padding:70px 20px 120px}
+      .hero h1{font-size:36px}
+    }
+
+    /* Contact */
+    .contacts a{display:inline-block; margin-right:12px; margin-bottom:8px; color:var(--mubas-blue); text-decoration:none}
+
+    footer{background:var(--muted); padding:18px 20px; text-align:center; color:#444}
+
+    /* small print */
+    .muted{color:#666; font-size:13px}
+
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <div class="topbar">
+        <!-- Replace logo.png with the official MUBAS logo file uploaded alongside this HTML -->
+        <img src="logo.png" alt="MUBAS logo" class="logo" onerror="this.style.display='none'" />
+        <div>
+          <div class="">MUBAS</div>
+          <h1>Join MUBAS Institute of Continuing Education — January 2026 Intake</h1>
+          <p>Flexible weekend and weekday diploma, certificate, and professional programmes designed for your future.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:18px">
+        <!-- currently links to MUBAS website root. Replace HREF with direct PDF link when available -->
+        <a class="btn" id="downloadBtn" href="https://mubas.ac.mw/documents/ICE_Application_Form.pdf" target="_blank" rel="noopener">Download Application Form</a>
+      </div> <div style="margin-top:28px">
+        <!-- currently links to MUBAS website root. Replace HREF with direct PDF link when available -->
+        <a class="btn" id="downloadBtn" href="https://www.mubas.ac.mw/download/1547" target="_blank" rel="noopener">Download Application Form For Postgraduate</a>
+      </div>
+       
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="card" id="about">
+      <h2>About MUBAS ICE</h2>
+      <p>The Institute of Continuing Education (ICE) at the Malawi University of Business and Applied Sciences (MUBAS) provides lifelong learning through certificate, diploma, and advanced diploma programmes. ICE partners with recognized professional bodies (CIM, ABMA, ICAM, CIPS, CILT, IOBM) to offer accredited and career-focused programmes delivered in flexible formats (weekday / weekend).</p>
+    </section>
+
+    <section class="card" id="programmes">
+      <h2>Programmes & Fees (January 2026)</h2>
+      <p class="muted">Below is the full list of programmes available for the January 2026 intake with entry qualifications, tuition fees & duration (as published by MUBAS ICE).</p>
+
+      <table aria-describedby="programmes">
+        <thead>
+          <tr>
+            <th>Programme</th>
+            <th>Entry Qualifications</th>
+            <th>Tuition Fees</th>
+            <th>Duration</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <!-- Sample rows derived from ICE copy.pdf. Add or edit rows as needed. -->
+          <tr>
+            <td>Diploma in Public Health (MUBAS)</td>
+            <td>At least four credits or its equivalent including English and any two of: Mathematics, Physical Science, Biology</td>
+            <td>K400,000.00 per semester<br>K800,000.00 per year</td>
+            <td>Three years</td>
+          </tr>
+
+          <tr>
+            <td>Diploma Graphics & Media Studies (Blantyre Campus only)</td>
+            <td>MSCE/GSCE</td>
+            <td>K300,000.00 per semester<br>K600,000.00 per year</td>
+            <td>Two years</td>
+          </tr>
+
+          <tr>
+            <td>Diploma in Journalism (MUBAS)</td>
+            <td>MSCE/GSCE</td>
+            <td>K300,000.00 per semester<br>K600,000.00 per year</td>
+            <td>Three years</td>
+          </tr>
+
+          <tr>
+            <td>Diploma in Secretarial Administration</td>
+            <td>MSCE/GSCE + 50 wpm typing & shorthand knowledge</td>
+            <td>K300,000.00 per semester<br>K600,000.00 per year</td>
+            <td>One year</td>
+          </tr>
+
+          <tr>
+            <td>Certificate in Secretarial Studies</td>
+            <td>MSCE/GSCE</td>
+            <td>K300,000.00 per semester<br>K600,000.00 per year</td>
+            <td>1.5 years</td>
+          </tr>
+
+          <tr>
+            <td>ABMA Programmes</td>
+            <td>MSCE/GSCE</td>
+            <td>K200,000.00 per semester (students to pay examination fees)</td>
+            <td>Six months per level</td>
+          </tr>
+
+          <tr>
+            <td>ICAM Courses (Accounting)</td>
+            <td>MSCE/GSCE</td>
+            <td>K200,000.00 per semester (students to pay examination fees)</td>
+            <td>1 year (Certificate) / 2 years (Technician Diploma)</td>
+          </tr>
+
+          <tr>
+            <td>CILT Courses (Logistics & Transport)</td>
+            <td>MSCE/GSCE (Certificate) – Relevant Diploma/Degree for higher levels</td>
+            <td>K200,000.00 per semester (certificate/diploma); K600,000.00 per year (advanced diploma)</td>
+            <td>Six months to 1 year</td>
+          </tr>
+
+          <tr>
+            <td>IOBM Courses (Banking)</td>
+            <td>MSCE/GSCE (certificate) – Relevant Diploma/Degree for higher levels</td>
+            <td>K200,000.00 per semester (certificate/diploma); K300,000.00 per semester (advanced diploma)</td>
+            <td>One year</td>
+          </tr>
+
+          <tr>
+            <td>CIPS (Procurement & Supply)</td>
+            <td>MSCE/GSCE (certificate) – CIPS certification for higher levels</td>
+            <td>Between K200,000.00 and K300,000.00 per semester depending on level (students to pay exam fees)</td>
+            <td>6 months to 1 year depending on level</td>
+          </tr>
+
+          <tr>
+            <td>ABE Programmes (Business, HR, Marketing)</td>
+            <td>MSCE/GSCE</td>
+            <td>K200,000.00 - K300,000.00 per semester (students to pay examination fees)</td>
+            <td>1 year / Six months depending on level</td>
+          </tr>
+
+          <tr>
+            <td>CIM Programmes (Marketing)</td>
+            <td>MSCE/GSCE (certificate) – Relevant Degree for higher levels</td>
+            <td>K200,000.00 - K300,000.00 per semester (students to pay examination fees)</td>
+            <td>Six months</td>
+          </tr>
+
+          <tr>
+            <td>International Institute of Certified Forensic Investigations (Diploma 1 & 2)</td>
+            <td>MSCE (Diploma 1 entry)</td>
+            <td>K400,000.00 per semester</td>
+            <td>Six months each</td>
+          </tr>
+
+          <!-- Add remaining programmes as needed (list in ICE copy.pdf had 22 items). For completeness, administrator can edit this table directly. -->
+
+        </tbody>
+      </table>
+
+      <p class="muted" style="margin-top:12px"></p>
+
+    </section>
+
+    <section class="card" id="apply">
+      <h2>How to Apply</h2>
+      <ol>
+        <li>Download and complete the <strong>Application Form</strong> (link above).</li>
+        <li>Attach certified copies of relevant certificates and the bank deposit slip for the non-refundable application fee.</li>
+        <li>Pay the non-refundable application fee of <strong>K10,000.00</strong> to:<br>
+          <strong>Account Name:</strong> Continuing Education Centre<br>
+          <strong>Account Number:</strong> 9100001168336 (Ginnery Corner Branch) — Standard Bank
+        </li>
+        <li>Submit the application package (electronically or physically) to any MUBAS campus listed below by <strong>Friday, 19 December 2025</strong>.</li>
+      </ol>
+
+      <p class="muted">Applications can be emailed to: <a href="mailto:ice@mubas.ac.mw">ice@mubas.ac.mw</a></p>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Contacts & Locations</h2>
+      <p class="muted">For further enquiries, kindly use the following contact numbers during working hours only.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:20px">
+        <div style="flex:1; min-width:240px">
+          <strong>Official Campus Contacts</strong>
+          <p class="muted">
+            Blantyre: +265 999 976 502 / +265 999 976 503<br>
+            Lilongwe: +265 999 976 501<br>
+            Mzuzu: +265 999 976 498<br>
+            Salima (Msalura): +265 998 677 346
+          </p>
+        </div>
+
+        <div style="flex:1; min-width:240px">
+          <strong>Platinum‑Z (Marketing Contact)</strong>
+          <p class="muted contacts">
+            <a class="inline-block mt-3 p-2 px-4 rounded text-white" style="background:var(--pz-magenta)"
+           href="https://wa.me/265888595600?text=Hello%20Platinum-Z,%20I%20would%20like%20to know more about%20Mubasice programmes." target="_blank">Chat on WhatsApp</a>
+          </p>
+        </div>
+      </div>
+
+      <div style="margin-top:12px">
+        <strong>Office / Postal Address</strong>
+        <p class="muted">The Institute Manager<br>
+        Institute of Continuing Education (ICE)<br>
+        Malawi University of Business and Applied Sciences (MUBAS)<br>
+        Private Bag 303 Chichiri, Blantyre 3</p>
+
+        <p class="muted">Follow ICE on social media: <a href="https://facebook.com/mubasice" target="_blank" rel="noopener">facebook.com/mubasice</a> • <a href="https://www.mubas.ac.mw" target="_blank" rel="noopener">mubas.ac.mw</a></p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="max-width:var(--maxwidth); margin:0 auto">
+        © 2025 MUBAS ICE — All Rights Reserved • Powered by Platinum‑Z
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small helper: if you host the actual PDF in the same folder name it mubas-ice-application.pdf
+    // then this script will update the Download button to point to it automatically if found.
+    (function(){
+      const possible = ['mubas-ice-application.pdf','mubas_ice_application.pdf','application-form-ice.pdf','application.pdf','mubas-ice-application-form.pdf'];
+      const btn = document.getElementById('downloadBtn');
+      possible.forEach(name=>{
+        fetch(name, {method:'HEAD'}).then(r=>{
+          if(r.ok){ btn.href = name; btn.textContent = 'Download Application Form (PDF)'; }
+        }).catch(()=>{});
+      })
+    })();
+  </script>
+
+</body>
+</html>
